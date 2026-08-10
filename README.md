@@ -90,7 +90,7 @@ pymudcement-optima/
 - [x] **Month 1** — Mud & Rheology Engine (mud weight, PV/YP, safe operating window)
 - [x] **Month 2** — Cementing & Hydraulics (ECD, annular pressure drop, slurry volumes, plug bumping)
 - [x] **Month 3** — GUI integration, validation against benchmark data (source code + tests complete)
-- [ ] Technical report — Mathematical Validation and Comparative Analysis sections
+- [x] Technical report — Mathematical Validation and Comparative Analysis sections
       (see `docs/technical_report_outline.md` and `docs/mathematical_validation.md`)
 
 ## Deployment (GitHub + Streamlit Community Cloud, free tier)
@@ -102,13 +102,13 @@ pymudcement-optima/
    git add .
    git commit -m "PyMudCement-Optima v2"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/pymudcement-optima.git
+   git remote add origin https://github.com/newtonian7/pymudcement_optima.git
    git push -u origin main
    ```
 
 2. **Deploy on Streamlit Community Cloud**
    - Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-   - Click **New app**, pick the `pymudcement-optima` repo and the `main` branch.
+   - Click **New app**, pick the `pymudcement_optima` repo and the `main` branch.
    - Set **Main file path** to `app/streamlit_app.py`.
    - Click **Deploy**. The free tier builds from `requirements.txt` automatically —
      no extra config needed since this repo already has `.streamlit/config.toml`.
@@ -125,8 +125,11 @@ pymudcement-optima/
 
 ## Team
 
-- Kenzy
-- Mac Karikari
+- KARIKARI Mac 
+- AGYEI Evans Boamah 
+- DWAMENA Caleb  
+- OFFEI Francisca Nketia
+- ASAMPANA Gladys Akugrema
 
 ## Course Info
 
