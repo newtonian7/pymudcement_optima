@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+*.log
+data/*.xlsx
+data/*.csv
+!data/.gitkeep
+!data/*_sample.csv

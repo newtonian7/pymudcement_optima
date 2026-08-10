@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymudcement-optima"
+version = "0.1.0"
+description = "Intelligent Mud & Cement Design Suite - PENG 258 capstone project, UENR"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
