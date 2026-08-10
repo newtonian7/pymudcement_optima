@@ -16,30 +16,40 @@ PyMudCement-Optima automates two core drilling engineering workflows:
 ## Project Structure
 
 ```
-pymudcement-optima/
-├── src/
-│   └── pymudcement/
-│       ├── __init__.py
-│       ├── hydrostatics.py     # Mud weight / pore pressure balance (Eq. 1)
-│       ├── rheology.py         # Bingham-Plastic model, PV/YP (Eq. 2)
-│       ├── hydraulics.py       # Annular pressure drop, ECD, hole cleaning
-│       ├── cementing.py        # Slurry/spacer/displacement volumes (Eq. 3), pump time
-│       ├── plug_design.py      # Plug bumping pressure, P&A plug design
-│       └── io_utils.py         # Mud report parsing, input validation
+PYMUDCEMENT-OPTIMA-V2/
+├── .streamlit/
+│   └── config.toml            # Theme config (Navy Blue)
 ├── app/
-│   └── streamlit_app.py        # GUI entry point
-├── tests/
+│   └── streamlit_app.py       # GUI — one page per SPE sub-capability, welcome dialog
+├── data/
+│   ├── mud_report_sample.csv       # depth, θ600/θ300, mud density
+│   └── pressure_profile_sample.csv # depth, pore pressure & fracture gradients
+├── docs/
+│   ├── introduction_design_basis.md
+│   ├── mathematical_validation.md
+│   ├── comparative_analysis.md
+│   ├── technical_report_outline.md
+│   ├── PyMudCement-Optima_Technical_Report.docx
+│   └── PyMudCement-Optima_Viva_Prep.docx
+├── src/pymudcement/            # Pure calculation core (SI units only, no I/O, no GUI)
+│   ├── __init__.py
+│   ├── hydrostatics.py         # Density & Pressure Balance (Eq. 1)
+│   ├── rheology.py             # Bingham-Plastic PV/YP model (Eq. 2)
+│   ├── hydraulics.py           # Annular pressure drop, ECD, hole cleaning
+│   ├── cementing.py            # Volumetrics (Eq. 3), slurry design, plug bumping
+│   ├── plug_design.py          # Suspension & abandonment plug design
+│   ├── io_utils.py             # Mud report / pressure profile parsing
+│   └── units.py                # SI <-> Field unit conversion (display layer only)
+├── tests/                      # pytest suite, one file per calculation module
 │   ├── test_hydrostatics.py
 │   ├── test_rheology.py
 │   ├── test_hydraulics.py
 │   ├── test_cementing.py
-│   └── test_plug_design.py
-├── data/                       # Sample mud reports, benchmark validation data
-├── docs/                       # Technical report drafts, hand-calc validation notes
-│   ├── technical_report_outline.md
-│   ├── introduction_design_basis.md   # Section 1 (drafted)
-│   ├── mathematical_validation.md     # Section 2 (drafted, worked case study)
-│   └── comparative_analysis.md        # Section 3 (drafted; cite a real source before submission)
+│   ├── test_plug_design.py
+│   ├── test_units.py
+│   └── test_io_utils.py
+├── .gitignore
+├── pyproject.toml
 ├── requirements.txt
 └── README.md
 ```
@@ -136,4 +146,7 @@ pymudcement-optima/
 
 - Course: PENG 258 — Drilling Engineering 1
 - Lecturer: Dr Yaw Akyampon Boakye-Ansah
-- Submission date: 8 August 2026
+- Submission date: 10 August 2026
+
+**🔗 Live app:** [pymudcementoptima2.streamlit.app](https://pymudcementoptima2.streamlit.app/)
+**📦 Repository:** [github.com/newtonian7/pymudcement_optima](https://github.com/newtonian7/pymudcement_optima)
