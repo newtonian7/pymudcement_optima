@@ -54,13 +54,14 @@ pymudcement-optima/
 
 2. **Create a virtual environment**
    ```bash
-   python3 -m venv venv
+   python -m venv venv
    source venv/bin/activate   # Windows: venv\Scripts\activate
    ```
 
 3. **Install dependencies**
    ```bash
    pip install -r requirements.txt
+   pip install -e.
    ```
 
 4. **Run the tests**
